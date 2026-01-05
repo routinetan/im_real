@@ -1,0 +1,24 @@
+2025-12-30T11:23:08.002+08:00 [INFO] {94bae3883ee0851842631b11f8e20da2} Starting IM system...
+2025-12-30T11:23:08.003+08:00 [INFO] {94bae3883ee0851842631b11f8e20da2} Database initialized successfully
+2025-12-30T11:23:08.014+08:00 [INFO] {94bae3883ee0851842631b11f8e20da2} Redis initialized successfully
+2025-12-30T11:23:08.017+08:00 [INFO] {94bae3883ee0851842631b11f8e20da2} IM system started successfully on port 8080
+2025-12-30T11:26:55.002+08:00 [INFO] {dcba276373e08518f831b33217d5f896} Starting IM system...
+2025-12-30T11:26:55.003+08:00 [INFO] {dcba276373e08518f831b33217d5f896} Database initialized successfully
+2025-12-30T11:26:55.012+08:00 [INFO] {dcba276373e08518f831b33217d5f896} Redis initialized successfully
+2025-12-30T11:26:55.017+08:00 [INFO] {dcba276373e08518f831b33217d5f896} IM system started successfully on port 8080
+2025-12-30T11:27:56.468+08:00 [INFO] {942cdcb281e08518121bfa18805f3d58} Starting IM system...
+2025-12-30T11:27:56.470+08:00 [INFO] {942cdcb281e08518121bfa18805f3d58} Database initialized successfully
+2025-12-30T11:27:56.478+08:00 [INFO] {942cdcb281e08518121bfa18805f3d58} Redis initialized successfully
+2025-12-30T11:27:56.482+08:00 [INFO] {942cdcb281e08518121bfa18805f3d58} IM system started successfully on port 8080
+2025-12-30T11:28:30.965+08:00 [INFO] {9cf504bb89e0851826a6ee148acf41e8} Starting IM system...
+2025-12-30T11:28:30.966+08:00 [INFO] {9cf504bb89e0851826a6ee148acf41e8} Database initialized successfully
+2025-12-30T11:28:30.974+08:00 [INFO] {9cf504bb89e0851826a6ee148acf41e8} Redis initialized successfully
+2025-12-30T11:28:30.976+08:00 [INFO] {9cf504bb89e0851826a6ee148acf41e8} IM system started successfully on port 8080
+2025-12-30T12:06:24.698+08:00 [INFO] {2c4804209be28518824eda07b27f2e3e} Starting IM system...
+2025-12-30T12:06:24.699+08:00 [INFO] {2c4804209be28518824eda07b27f2e3e} Database initialized successfully
+2025-12-30T12:06:24.707+08:00 [INFO] {2c4804209be28518824eda07b27f2e3e} Redis initialized successfully
+2025-12-30T12:06:24.710+08:00 [INFO] {2c4804209be28518824eda07b27f2e3e} IM system started successfully on port 8080
+2025-12-30T13:03:40.640+08:00 [INFO] {fca82f1ebbe58518e2ee8403aecf0da3} Starting IM system...
+2025-12-30T13:03:40.641+08:00 [INFO] {fca82f1ebbe58518e2ee8403aecf0da3} Database initialized successfully
+2025-12-30T13:03:40.650+08:00 [INFO] {fca82f1ebbe58518e2ee8403aecf0da3} Redis initialized successfully
+2025-12-30T13:03:40.653+08:00 [INFO] {fca82f1ebbe58518e2ee8403aecf0da3} IM system started successfully on port 8080
